@@ -7,7 +7,13 @@
   <name>SheetWeave</name>
   <description>Java 8 Excel reports with functional components and lazy tables, using native XLSX and XLSB writers.</description>
   <url>https://github.com/Doc-Weave-Kit/SheetWeave</url>
-  <licenses><license><name>MIT License</name><url>https://opensource.org/license/mit</url><distribution>repo</distribution></license></licenses>
+  <licenses>
+    <license>
+      <name>Apache License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
   <scm>
     <connection>scm:git:https://github.com/Doc-Weave-Kit/SheetWeave.git</connection>
     <developerConnection>scm:git:ssh://git@github.com/Doc-Weave-Kit/SheetWeave.git</developerConnection>
