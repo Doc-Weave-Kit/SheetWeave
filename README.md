@@ -122,3 +122,7 @@ Recompile clients after upgrading. The typed factories now return DataTable and 
 This revision removes external report templates, stylesheet parsing, schema generation and template caches. Move conditions, loops, expressions and component parameters into Java methods. Keep `Details`, `RowBlock`, `Cell`, `ExcelFormat` and direct report callbacks where useful. Only column defaults can come from INI. The workbook's native package syntax is unchanged.
 
 See [architecture](docs/architecture.md), [contributing](CONTRIBUTING.md) and [license](LICENSE).
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE). Third-party components retain their respective licenses. Earlier MIT-licensed versions retain their original terms; see the [previous license](docs/previous-license-mit.txt).
